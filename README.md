@@ -8,9 +8,9 @@
 
 10 Etsy print-on-demand listings with 300 DPI canvases, mockups, SEO tags, Printify payloads, and a local catalog server.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](https://github.com/1nc0gn30/storefront-catalog/blob/main/LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](https://github.com/NullAITech/storefront-catalog/blob/main/LICENSE)
 [![Python 3](https://img.shields.io/badge/python-3.x-blue?style=flat-square)](server.py)
-[![Version 2.6.0](https://img.shields.io/badge/version-2.6.0-informational?style=flat-square)](https://github.com/1nc0gn30/storefront-catalog)
+[![Version 2.6.0](https://img.shields.io/badge/version-2.6.0-informational?style=flat-square)](https://github.com/NullAITech/storefront-catalog)
 [![Tests](https://img.shields.io/badge/tests-pytest-yellow?style=flat-square)](tests/test_catalog.py)
 
 | 10 listings (2 apparel · 2 mugs · 2 totes · 2 wall art · 2 craft) | $203.41 basket retail |
@@ -22,7 +22,7 @@
 ## 30-Second Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/storefront-catalog.git
+git clone https://github.com/NullAITech/storefront-catalog.git
 cd storefront-catalog
 python3 server.py --port 8143
 ```
@@ -43,8 +43,8 @@ python3 build_showcase.py
 
 `storefront-catalog` holds the `YourDigitalSpace` Etsy print-on-demand storefront: 10 listings aimed at botanical, gardening, songbird, tote, digital wall art, and quilting/embroidery buyers. Each listing ships with a 300 DPI master print canvas (`assets/canvases/`), a lifestyle mockup (`assets/mockups/`), 13 SEO tags of at most 20 characters each, an Etsy title of at most 140 characters, and a Printify v1 fulfillment payload (`payloads/`). `server.py` is a zero-dependency HTTP daemon on `127.0.0.1:8143` that serves the static showcase (`public/index.html`) and a JSON API over the manifest (`catalog_manifest.json`) and the ready-to-publish draft bundle (`data/live_drafts.json`).
 
-- Repository: `https://github.com/1nc0gn30/storefront-catalog`
-- Zoth Studio v2 dossier: `https://zoth.nullai.tech/tools/storefront-catalog`
+- Repository: `https://github.com/NullAITech/storefront-catalog`
+- Zoth Studio v2 dossier: `https://zoth.tech/tools/storefront-catalog`
 - Local workstation: `http://127.0.0.1:8143`
 - Version: `2.6.0`
 
@@ -92,7 +92,7 @@ The showcase page (`public/index.html`) renders the listings as a filterable car
 | `GET /api/drafts` (`/api/live-drafts`) | Compiled `data/live_drafts.json` bundle |
 | `GET /api/payloads/<product_id>` | Printify v1 JSON payload for one product ID |
 
-On ZothOS v3.4.0, `storefront-catalog` and `storefront-catalog-tui` integrate with Zoth Studio v2 (`https://zoth.nullai.tech/tools/storefront-catalog`).
+On ZothOS v3.4.0, `storefront-catalog` and `storefront-catalog-tui` integrate with Zoth Studio v2 (`https://zoth.tech/tools/storefront-catalog`).
 
 ## Repository Tree
 
@@ -140,4 +140,4 @@ This catalog and showcase are free and open-source with no paywalls or feature g
 
 ## License & Attribution
 
-MIT License — Engineered by **Neal Frazier Tech** (`@1nc0gn30`, [github.com/1nc0gn30/storefront-catalog](https://github.com/1nc0gn30/storefront-catalog)) • [NullAI Platform](https://nullai.tech) • Cataloged in [Zoth Studio](https://zoth.nullai.tech).
+MIT License — Engineered by **Neal Frazier Tech** (`@1nc0gn30`, [github.com/NullAITech/storefront-catalog](https://github.com/NullAITech/storefront-catalog)) • [NullAI Platform](https://nullai.tech) • Cataloged in [Zoth Studio](https://zoth.tech).
